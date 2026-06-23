@@ -1,0 +1,6 @@
+# Uso: docker compose -f docker-compose.yml -f docker-compose.suricata.yml up --build
+# La ruta del host debe existir y ser legible antes de iniciar el contenedor.
+services:
+  backend:
+    volumes:
+      - ${SURICATA_EVE_HOST_PATH:-/var/log/suricata/eve.json}:/var/log/suricata/eve.json:ro

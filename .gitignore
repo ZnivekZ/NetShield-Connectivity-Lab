@@ -1,0 +1,63 @@
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# Secretos y configuraciones locales
+*.pem
+*.key
+*.crt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Frontend / Node
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# Bases y datos locales
+*.mmdb
+*.mmdb.gz
+backend/data/geoip/
+
+# Temporales y caches
+.tmp/
+tmp/
+backend/tmp*/
+*.tmp
+*.temp
+.cache/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Documentacion interna excluida del repositorio
+consideraciones de implementacion.md
+implemnetacionPar2.md
+consideraciond e implementacion.md
+implementarcionPar2.md

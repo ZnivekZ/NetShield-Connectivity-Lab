@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="NetShield Connectivity Lab - Centro de monitoreo de integraciones de ciberseguridad" />
+    <meta name="theme-color" content="#020617" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>NetShield Connectivity Lab</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('netshield_theme') || 'dark';
+          var scale = localStorage.getItem('netshield_font_scale') || '1';
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.style.setProperty('--font-scale', scale);
+        } catch (_) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
